@@ -1,0 +1,34 @@
+
+# Core LangChain and LCEL
+langchain
+langchain-core
+
+# Agent orchestration and ReAct
+langgraph
+
+# Groq LLM integration
+langchain-groq
+groq
+
+# Tavily web search
+langchain-tavily
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment configuration
+python-dotenv
+pydantic
+
+# HTTP and asynchronous requests
+httpx
+aiohttp
+
+# Retry handling
+tenacity
+
+# Type compatibility
+typing-extensions
